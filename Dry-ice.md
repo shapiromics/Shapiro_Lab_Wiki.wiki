@@ -1,0 +1,3 @@
+The sequencing lab next door to us has graciously offered their dry ice whenever they have some (that they don’t need). They wont always have that much though. It can be found in their blue freezer box.
+
+If you need more you can get it in the basement of the Otto Maas Chemistry building (801 Sherbrooke St W), outside room 41, which is by the loading door. You just need to sign a paper saying what lab you’re from, how many scoops you took, and which FOAPAL number should be charged. Note that you need to bring your own container(s).
