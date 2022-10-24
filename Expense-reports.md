@@ -1,0 +1,1 @@
+Expense report PDFs can be created through Minerva, and then need to be signed by the submitter and Jesse, and then can be submitted here: https://forms.office.com/r/uiFtYAJpyf
