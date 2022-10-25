@@ -16,9 +16,10 @@ scontrol show hostname > ./node_list_${SLURM_JOB_ID}
 cd /home/gdouglas/projects/def-shapiro/gdouglas/panaroo_phylotype_ortholog_fastas
 
 cat /home/gdouglas/projects/def-shapiro/gdouglas/cmds/prank_cmds.sh | parallel -j 64 --sshloginfile /home/gdouglas/projects/def-shapiro/gdouglas/cmds/node_list_${SLURM_JOB_ID} --workdir $PWD 'bash prank_modules.sh; {}'
+```
 
-
-# Where prank_modules.sh contains:
+*Where prank_modules.sh contains:*
+```
 module load StdEnv/2020  gcc/9.3.0
 module load prank/170427
 ```
