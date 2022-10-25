@@ -1,9 +1,7 @@
 ### Description
-Forsythia is the Ubuntu server in the McGill lab (currently at Gavin’s desk). It’s a headless server, meaning that there’s no graphical user interface, and it’s typically used by sshing in. There are 64 processors and 251 GB of RAM. A key restriction of this server is that no one in the lab has root access, which means that for adding users and installing programs server-wide need to make a request to the Genome Centre IT. Fortunately they generally reply really quickly and are very helpful.
+Forsythia is the Ubuntu server in the McGill lab (currently at Gavin’s desk). It’s a headless server, meaning that there’s no graphical user interface, and it’s typically used by sshing in. There are 64 processors and 251 GB of RAM. **A key restriction of this server is that no one in the lab has root access, which means that for adding users and installing programs server-wide need to make a request to the Genome Centre IT.** Fortunately they generally reply really quickly and are very helpful.
 
 There is only 1 TB on the make drive mounted at / (which includes /home, where all user directories are). However, there are two larger drives (/data1 and /data2) which have 14 TB  each, which people can use when working with large files. Note that none of these directories are backed up though (including /home), so this is not a good place for long-term storage and data loss could easily happen if there are any drive malfunctions.
-
-**Note that the Genome Centre IT staff setup the server originally and have sudo access so they can also help with problems that you might run into. We do not have sudo access unfortunately, so we need to go through them for certain things, including adding new users.**
 
 To allow the user to connect to Forsythia with their ssh key, make sure that their public key is added to /home/$USER/.ssh/authorized_keys
 
