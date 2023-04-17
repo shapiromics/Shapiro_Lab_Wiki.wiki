@@ -1,1 +1,5 @@
-Expense report PDFs can be created through Minerva, and then need to be signed by the submitter and Jesse, and then can be submitted here: https://forms.office.com/r/uiFtYAJpyf
+Expense report PDFs can be created through Minerva (Minerva --> Employee Menu --> Advances and Expense Reports Menu), and then need to be signed by the submitter and Jesse, and then can be submitted here: https://forms.office.com/r/uiFtYAJpyf
+
+You can fill out _advance_ expense reports to get reimbursed for conferences and other expensive payments in advance of the actual travel (or other relevant) dates. For staff, there is a similar option on Minerva and you will need to provide evidence of the conference and your planned attendance (e.g., screenshots of the conference website). Jesse will need to sign and then are submitted on the same portal.
+
+For advance expense reports for students, they will not have the option to choose advance expense reports (as this is on the "Employee option"), so a staff member (e.g., a postdoc or Jesse) must go on Minerva and select "Submit an Advance Request for Someone Else" under the advance reports menu. They can then submit for the form on behalf of the student (note that they ask that the student first confirm they have provided their Direct Deposit Bank Account information through the Student Menu in Minerva).
