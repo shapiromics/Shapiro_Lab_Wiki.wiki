@@ -66,7 +66,7 @@ See https://github.com/shapiromics/Shapiro_Lab_Wiki/wiki/Compute-Canada-queue-pr
 |Backup|Yes (if stored in right place)|No|
 |Computing power|Can be massive, but limited due to quotas|Limited|
 |Pre-installed software|A lot\*|None|
-|Install custom software|* Python based tools can be installed into virtual environments\*\*\ * Singularities can be added by us (?) *  Have to contact support for everything else * We are not supposed to use conda|* Easily feasible via conda * We do not have admin rights, so cannot be globally installed, but in homedir|
+|Install custom software| <ul><li>Python based tools can be installed into virtual environments\*\*</li><li>Singularities can be added by us (?)</li><li>Have to contact support for everything else</li><li>We are not supposed to use conda</li></ul>|* Easily feasible via conda * We do not have admin rights, so cannot be globally installed, but in homedir|
 |Internet access|No (?)|Yes|
 
 
