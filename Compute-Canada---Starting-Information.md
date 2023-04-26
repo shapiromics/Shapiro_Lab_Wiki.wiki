@@ -49,7 +49,7 @@ This is a template of a SLURM script header: \
 `#SBATCH --mem-per-cpu=3984M`\
 `#SBATCH --mail-user=aline.cuenod@mail.mcgill.ca`\
 `#SBATCH --mail-type=ALL`\
-`#SBATCH --account=ctb-shapiro`\
+`#SBATCH --account=ctb-shapiro`
 
 The account you specify here is the account where the time and cpu you indicate are being accounted for. You can check priorities of the different accounts by typing: 
 
@@ -58,6 +58,21 @@ The account you specify here is the account where the time and cpu you indicate 
 On Narval `ctb-shapiro` is the usual one to use, and on Béluga that would be `def-shapiro-ab`.
 
 See https://github.com/shapiromics/Shapiro_Lab_Wiki/wiki/Compute-Canada-queue-priority and see https://docs.alliancecan.ca/wiki/Running_jobs for more information. 
+
+# Compute Canada vs. Labservers: 
+
+|------------------------|Compute Canada|Forsythia / Jaborosa|
+|------------------------|--------------|--------------------|
+|Backup|Yes (if stored in right place)|No|
+|Computing power|Can be massive, but limited due to quotas|Limited|
+|Pre-installed software|A lot\*|None|
+|Install custom software|- Python based tools can be installed into virtual environments\*\*\- Singularities can be added by us (?)\- Have to contact support for everything else\- We are not supposed to use conda\|- Easily feasible via conda\- We do not have admin rights, so cannot be globally installed, but in homedir|
+|Internet access|No (?)|Yes|
+
+
+*see https://docs.alliancecan.ca/wiki/Available_software#List_of_globally-installed_modules and https://genpipes.readthedocs.io/en/latest/deploy/access_gp_pre_installed.html#docs-access-gp-pre-installed and https://genpipes.readthedocs.io/en/latest/c3gres/cvmfs_modules.html
+
+** see https://docs.alliancecan.ca/wiki/Python#Creating_and_using_a_virtual_environment
 
 
 
