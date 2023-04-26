@@ -26,13 +26,13 @@ See https://docs.alliancecan.ca/wiki/Getting_started#What_resources_are_availabl
 When you login for the first time, your home directory is created (sometimes this takes a few hours, if it's not there, try again the next day). 
 Your home directory is not entirely empty, but contains symlinks to three locations, namely Scratch, Projects, Nearline. These locations have different purposes: 
 
-\textbf{HOME}: Does not have a lot of quota and is therefore no good place to store your data. A good use of this location would eg be to store your source code, parameter files and submission scripts. 
+**HOME**: Does not have a lot of quota and is therefore no good place to store your data. A good use of this location would eg be to store your source code, parameter files and submission scripts. 
 
-PROJECT: This is a good place to store relatively static data, but not where you do your actual calculations (i.e. not changed more than once a month). This is regularly back-upped and never purged (It's not good to change these files a lot due to the tape-based backup system). 
+**PROJECT**: This is a good place to store relatively static data, but not where you do your actual calculations (i.e. not changed more than once a month). This is regularly back-upped and never purged (It's not good to change these files a lot due to the tape-based backup system). 
 
-SCRATCH: This is where you can do calculations and have less static files, but ATTENTION! This location is regularly purged (all content deleted). It therefore makes sense to work here and move the files you want to keep before purging to the PROJECT directory. There will be an E-mail before purging, but I guess it makes sense to set-up regular reminders to transfer files to PROJECT once a month. 
+**SCRATCH**: This is where you can do calculations and have less static files, but ATTENTION! This location is regularly purged (all content deleted). It therefore makes sense to work here and move the files you want to keep before purging to the PROJECT directory. There will be an E-mail before purging, but I guess it makes sense to set-up regular reminders to transfer files to PROJECT once a month. 
 
-NEARLINE: This is for long term storage and the number (but not the size) of files should be limited. An idea would eg be to tar zip finished projects and move them to this location to free the space up from other locations. 
+**NEARLINE**: This is for long term storage and the number (but not the size) of files should be limited. An idea would eg be to tar zip finished projects and move them to this location to free the space up from other locations. 
 
 You can check how much space is left where, by typing: 
 `diskusage_report`
@@ -42,14 +42,14 @@ See https://docs.alliancecan.ca/wiki/Storage_and_file_management for more inform
 # How do I run a job?
 Jobs can be run using sbatch. 
 
-This is a template of a SLURM script header: \n
-`#!/bin/bash`\n
-`#SBATCH --time=6:00:00`\n
-`#SBATCH --cpus-per-task=16`\n
-`#SBATCH --mem-per-cpu=3984M`\n
-`#SBATCH --mail-user=aline.cuenod@mail.mcgill.ca`\n
-`#SBATCH --mail-type=ALL`\n
-`#SBATCH --account=ctb-shapiro`\n
+This is a template of a SLURM script header: \
+`#!/bin/bash`\
+`#SBATCH --time=6:00:00`\
+`#SBATCH --cpus-per-task=16`\
+`#SBATCH --mem-per-cpu=3984M`\
+`#SBATCH --mail-user=aline.cuenod@mail.mcgill.ca`\
+`#SBATCH --mail-type=ALL`\
+`#SBATCH --account=ctb-shapiro`\
 
 The account you specify here is the account where the time and cpu you indicate are being accounted for. You can check priorities of the different accounts by typing: 
 
